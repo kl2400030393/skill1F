@@ -1,0 +1,4 @@
+HEAD
+Feature branch update added
+Bug fix applied
+bug-fix
